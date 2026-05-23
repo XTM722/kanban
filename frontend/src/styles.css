@@ -1,0 +1,165 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f4f4f4;
+  color: #222;
+  font-family: system-ui, sans-serif;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  border: 1px solid #444;
+  background: #fff;
+  cursor: pointer;
+  padding: 6px 10px;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+input,
+textarea,
+select {
+  border: 1px solid #aaa;
+  padding: 8px;
+  width: 100%;
+}
+
+label {
+  display: grid;
+  gap: 4px;
+  font-weight: 600;
+}
+
+.app {
+  padding: 20px;
+}
+
+.topbar {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.topbar h1 {
+  font-size: 28px;
+  margin: 0;
+}
+
+.error {
+  background: #ffe8e8;
+  border: 1px solid #d00000;
+  color: #9b0000;
+  padding: 10px;
+}
+
+.forms {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: minmax(240px, 360px) minmax(300px, 520px);
+  margin-bottom: 16px;
+}
+
+.panel,
+.edit-column {
+  background: #fff;
+  border: 1px solid #ccc;
+  display: grid;
+  gap: 12px;
+  padding: 14px;
+}
+
+.panel h2 {
+  font-size: 18px;
+  margin: 0;
+}
+
+.edit-column {
+  align-items: end;
+  grid-template-columns: 1fr auto auto;
+  margin-bottom: 16px;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.board {
+  align-items: start;
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.column {
+  background: #fff;
+  border: 1px solid #bbb;
+  min-height: 220px;
+}
+
+.column-header {
+  align-items: center;
+  border-bottom: 1px solid #ddd;
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+  padding: 10px;
+}
+
+.column-header h2 {
+  font-size: 18px;
+  margin: 0;
+}
+
+.column-header div {
+  display: flex;
+  gap: 6px;
+}
+
+.cards {
+  display: grid;
+  gap: 10px;
+  padding: 10px;
+}
+
+.card {
+  border: 1px solid #ddd;
+  padding: 10px;
+}
+
+.card h3 {
+  font-size: 16px;
+  margin: 0 0 6px;
+}
+
+.card p,
+.empty {
+  margin: 0 0 10px;
+  white-space: pre-wrap;
+}
+
+@media (max-width: 760px) {
+  .forms,
+  .edit-column {
+    grid-template-columns: 1fr;
+  }
+
+  .topbar {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+  }
+}
